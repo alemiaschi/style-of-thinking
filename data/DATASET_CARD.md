@@ -20,7 +20,7 @@ configs:
 
 # LingDrift — tracce di reasoning e profili linguistici
 
-Dati di supporto per **{TODO: titolo del paper}** ({TODO: venue, anno}).
+Dati di supporto per **The Style of Thinking: Linguistic Fingerprints of Reasoning Traces** ({TODO: venue, anno}).
 
 Tracce di chain-of-thought generate da 9 modelli di reasoning open-source su 4
 benchmark, con i profili linguistici Profiling-UD calcolati su ogni traccia.

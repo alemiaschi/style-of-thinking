@@ -12,7 +12,7 @@ Uso:
 """
 import argparse, os, sys
 
-SRC = os.environ.get('LINGDRIFT_DATA', '/home/alessio/LingDrift/data')
+SRC = os.environ.get('STYLE_OF_THINKING_DATA', '/home/alessio/LingDrift/data')
 MODELS = ['qwen3-1.7b', 'qwen3-4b', 'qwen3-8b', 'qwen3-14b', 'qwen3-32b',
           'olmo-3-7b-think', 'glm-z1-9b-0414',
           'deepseek-r1-distill-llama-70b', 'deepseek-r1-distill-qwen-32b']
@@ -37,7 +37,7 @@ def plan():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--repo', required=True, help='es. alemiaschi/lingdrift')
+    ap.add_argument('--repo', required=True, help='es. alemiaschi/style-of-thinking')
     ap.add_argument('--private', action='store_true', default=True)
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()

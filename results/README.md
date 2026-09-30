@@ -1,12 +1,8 @@
 # Risultati
 
-Figure e tabelle del paper. **Da popolare quando arriva il paper**: al momento non so
-quali figure siano effettivamente incluse, quindi qui c'e' solo il materiale che
-sicuramente serve.
+| Cartella | Contenuto |
+|---|---|
+| `paper5/` | configurazione del paper: 5 modelli. `combined_fingerprint_by_dataset_selected` = **Figura 2**; `model_profile_variance_partition.csv` = eta^2 di App. C (ordina le Tabelle 8-11); `distinctiveness_vs_accuracy_correlation.csv` = le correlazioni di §4.1 |
+| `all7/` | stessa analisi con Qwen3-14B e Qwen3-32B aggiunti |
 
-Gli output sono rigenerabili con gli script in `code/analysis/` una volta scaricati
-i dati (vedi `data/README.md`).
-
-> Contenuto attuale (provvisorio, versione a 7 modelli con Qwen3-14B/32B):
-> - `fingerprint_7models/` — fingerprint combinato per benchmark + scatter distintivita'/accuratezza
-> - `model_profile_variance_partition.csv` — eta^2 per feature (versione a 5 modelli del paper)
+Tutto e' rigenerabile con gli script in `code/analysis/` dopo aver scaricato i dati.
