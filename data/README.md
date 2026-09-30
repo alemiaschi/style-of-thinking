@@ -1,12 +1,12 @@
 # Dati
 
 I dati non sono versionati su GitHub per motivi di dimensione (vedi tabella).
-Sono distribuiti separatamente: **{TODO: link Zenodo / HuggingFace}**.
+Sono distribuiti su **HuggingFace Datasets**: {TODO: link}
 
 | Contenuto | Dimensione grezza | Compressa | Dove |
 |---|---|---|---|
-| `traces/` — tracce di reasoning (9 modelli x 4 benchmark, JSONL) | 904 MB | ~375 MB | {TODO} |
-| `profiled/*_full.csv` — profili Profiling-UD a livello di traccia | 747 MB | ~330 MB | {TODO} |
+| `traces/` — tracce di reasoning (9 modelli x 4 benchmark, JSONL) | 904 MB | ~375 MB | HuggingFace |
+| `profiled/*_full.csv` — profili Profiling-UD a livello di traccia | 747 MB | ~330 MB | HuggingFace |
 | `profiled/*_sentences.parquet` — profili a livello di frase | 58,8 GB | — | su richiesta / non distribuiti |
 
 ## Struttura attesa
