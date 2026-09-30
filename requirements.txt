@@ -1,0 +1,15 @@
+# Analisi (sufficiente per riprodurre figure e tabelle del paper)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+matplotlib>=3.7
+pyarrow>=14.0
+
+# Profiling linguistico (solo se si rigenera il profiling dalle tracce)
+stanza>=1.7
+
+# Inference (solo se si rigenerano le tracce di reasoning)
+# vllm>=0.6
+# transformers>=4.44
