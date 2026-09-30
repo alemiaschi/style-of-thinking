@@ -10,19 +10,9 @@ Authenticate first with:  huggingface-cli login
     python scripts/upload_to_hf.py --repo <user>/style-of-thinking --dry-run
     python scripts/upload_to_hf.py --repo <user>/style-of-thinking
 """
-Carica tracce e profili su HuggingFace Datasets.
-
-Carica i file direttamente (niente archivi intermedi): utile perche' la macchina
-di lavoro ha poco spazio libero. I file grandi passano automaticamente per LFS.
-
-Richiede l'autenticazione:   huggingface-cli login
-Uso:
-    python scripts/upload_to_hf.py --repo <utente>/lingdrift --dry-run
-    python scripts/upload_to_hf.py --repo <utente>/lingdrift
-"""
 import argparse, os, sys
 
-SRC = os.environ.get('STYLE_OF_THINKING_DATA', '/home/alessio/LingDrift/data')
+SRC = os.environ.get('STYLE_OF_THINKING_DATA', 'data')
 MODELS = ['qwen3-1.7b', 'qwen3-4b', 'qwen3-8b', 'qwen3-14b', 'qwen3-32b',
           'olmo-3-7b-think', 'glm-z1-9b-0414',
           'deepseek-r1-distill-llama-70b', 'deepseek-r1-distill-qwen-32b']
