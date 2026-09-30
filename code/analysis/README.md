@@ -1,17 +1,14 @@
-# Analisi del paper
+# Analysis
 
-Script che riproducono figure e tabelle di *The Style of Thinking*.
-La mappatura elemento-del-paper -> script e' nel [README principale](../../README.md#riproduzione-delle-analisi).
+Scripts reproducing the figures and tables of *The Style of Thinking*. The mapping from
+paper elements to scripts is in the [main README](../../README.md#reproducing-the-results).
 
-Tutti gli script si lanciano **dalla root del repo** e risolvono i percorsi rispetto ad
-essa (`data/`, `results/`, `feature_names.tsv`, `features_to_remove.tsv`).
+All scripts are run from the repository root and resolve paths relative to it (`data/`,
+`results/`, `feature_names.tsv`, `features_to_remove.tsv`).
 
-## Due cose da sapere
+<!-- TODO: analysis_model_profile.py is hard-coded to the five models of the paper. To
+     compute eta^2 over the extended seven-model set it needs the same --models / --out
+     arguments that analysis_model_analysis.py already has. -->
 
-**`analysis_model_profile.py` e' fissato ai 5 modelli del paper.** Per estendere l'eta^2 a
-7 modelli va reso configurabile come `analysis_model_analysis.py` (che ha gia' `--models` e
-`--out`).
-
-**Le analisi per decile non coprono Qwen3-14B e Qwen3-32B.** Quei due modelli hanno solo il
-profiling a livello di traccia; servono i `_sentences.parquet`, da rigenerare con
-`code/profiling/profile_traces.py --level sentences`.
+<!-- TODO: the decile-level scripts require sentence-level profiles, which exist for the
+     five paper models but not for Qwen3-14B and Qwen3-32B. -->
