@@ -1,0 +1,84 @@
+\begin{table}[t!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll|rrrr}
+\toprule
+\textbf{Model} & \textbf{Feature} & \textbf{GPQA} & \textbf{MuSR} & \textbf{Strat.QA} & \textbf{BBH} \\
+\midrule
+Qwen3-1.7B & \multicolumn{5}{c}{\textit{No feature significant in $\geq$3 benchmarks}} \\
+\midrule
+\multirow{10}{*}{Qwen3-4B}
+ & n\_chars             & -0.56 & -0.39 & -0.59 & -0.44 \\
+ & n\_sentences         & -0.51 &       & -0.51 & -0.27 \\
+ & n\_tokens            & -0.49 & -0.38 & -0.58 & -0.39 \\
+ & upos\_CCONJ          & -0.33 &       & -0.25 & -0.44 \\
+ & upos\_DET            & -0.45 &       & -0.15 & -0.50 \\
+ & verb\_edges\_4       &       & -0.49 & -0.18 & -0.71 \\
+ & dep\_det             & -0.45 &       & -0.15 & -0.47 \\
+ & dep\_discourse       &  0.24 &       &  0.24 &  0.69 \\
+ & dep\_xcomp           &  0.35 &       &  0.17 &  0.44 \\
+ & subord\_chains\_depth\_3 &       &  0.53 & -0.05 & -0.10 \\
+\midrule
+\multirow{14}{*}{Qwen3-8B}
+ & n\_chars             & -0.57 & -0.76 & -0.61 & -0.73 \\
+ & n\_sentences         & -0.50 & -0.73 & -0.55 & -0.51 \\
+ & n\_tokens            & -0.49 & -0.74 & -0.59 & -0.64 \\
+ & upos\_CCONJ          & -0.35 & -0.49 & -0.29 & -0.61 \\
+ & upos\_SCONJ          &       & -0.59 & -0.25 & -1.11 \\
+ & upos\_VERB           & -0.23 &       &  0.15 & -0.47 \\
+ & aux\_Sing+1          & -0.42 & -0.71 & -0.25 & -0.37 \\
+ & verb\_edges\_2       &  0.25 &       &  0.17 &  0.51 \\
+ & dep\_aux             & -0.28 & -0.41 &       & -0.65 \\
+ & dep\_cc              &       & -0.52 & -0.29 & -0.47 \\
+ & dep\_discourse       &  0.44 &       &  0.24 &  0.73 \\
+ & dep\_xcomp           &       &  0.50 &  0.14 &  0.54 \\
+ & subord\_post         &       &  0.37 &  0.16 &  0.55 \\
+ & subord\_pre          &       & -0.37 & -0.16 & -0.55 \\
+\midrule
+\multirow{11}{*}{Qwen3-14B}
+ & n\_chars             & -0.65 & -0.55 & -0.53 & -0.54 \\
+ & n\_sentences         & -0.60 & -0.56 & -0.46 & -0.32 \\
+ & n\_tokens            & -0.60 & -0.57 & -0.52 & -0.47 \\
+ & upos\_CCONJ          & -0.47 &       & -0.36 & -0.72 \\
+ & aux\_Sing+1          & -0.30 &       & -0.36 & -0.16 \\
+ & dep\_det:predet      & -0.11 &       & -0.12 & -0.20 \\
+ & dep\_discourse       &  0.46 &       &  0.27 &  0.77 \\
+ & dep\_xcomp           &  0.33 &       &  0.16 &  0.47 \\
+ & subord\_post         &       &  0.45 &  0.19 &  0.47 \\
+ & subord\_pre          &       & -0.45 & -0.19 & -0.47 \\
+ & avg\_links\_len      &       & -0.41 & -0.22 & -0.79 \\
+\midrule
+\multirow{12}{*}{Qwen3-32B}
+ & n\_chars             & -0.84 & -0.61 & -0.66 & -0.50 \\
+ & n\_sentences         & -0.79 & -0.56 & -0.58 & -0.33 \\
+ & n\_tokens            & -0.79 & -0.61 & -0.65 & -0.44 \\
+ & upos\_CCONJ          & -0.52 &       & -0.22 & -0.69 \\
+ & upos\_SCONJ          &       & -0.48 & -0.23 & -1.08 \\
+ & verbs\_Sing+1        &  0.32 &       &  0.27 &  0.41 \\
+ & verbs\_Sing+3        & -0.37 &       & -0.17 & -0.47 \\
+ & dep\_discourse       &  0.47 &       &  0.31 &  0.66 \\
+ & dep\_expl            & -0.20 &  0.46 &       &  0.44 \\
+ & subord\_post         &       &  0.41 &  0.25 &  0.76 \\
+ & subord\_pre          &       & -0.41 & -0.25 & -0.76 \\
+ & max\_links\_len      & -0.22 &       & -0.25 & -0.65 \\
+\midrule
+\multirow{3}{*}{OLMo-3-7B}
+ & n\_chars             & -1.10 &       & -0.32 & -0.53 \\
+ & n\_tokens            & -1.10 &       & -0.30 & -0.47 \\
+ & max\_links\_len      & -0.32 &       & -0.13 & -0.41 \\
+\midrule
+\multirow{8}{*}{GLM-Z1-9B}
+ & n\_chars             & -0.64 &       & -0.32 & -0.71 \\
+ & n\_sentences         & -0.56 &       & -0.30 & -0.54 \\
+ & n\_tokens            & -0.57 &       & -0.32 & -0.67 \\
+ & ttr\_form\_200       & -0.33 &       & -0.32 & -0.52 \\
+ & ttr\_lemma\_200      & -0.32 &       & -0.32 & -0.52 \\
+ & upos\_CCONJ          & -0.51 &       & -0.24 & -0.69 \\
+ & aux\_Sing+1          & -0.45 &       & -0.36 & -0.26 \\
+ & dep\_discourse       &  0.56 &       &  0.24 &  0.41 \\
+\bottomrule
+\end{tabular}
+\caption{Cohen's $d$ values of Profiling-UD features that vary significantly between successful and unsuccessful reasoning traces.}
+\label{tab:effect-size-ud}
+\end{table}

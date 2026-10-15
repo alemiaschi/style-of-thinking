@@ -1,0 +1,74 @@
+\begin{table}[t!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll|rrrr}
+\toprule
+\textbf{Model} & \textbf{N-gram} & \textbf{GPQA} & \textbf{MuSR} & \textbf{Strat.QA} & \textbf{BBH} \\
+\midrule
+Qwen3-1.7B & \multicolumn{5}{c}{\textit{No n-gram significant in $\geq$3 benchmarks}} \\
+\midrule
+\multirow{8}{*}{Qwen3-4B}
+ & okay                 &   .58 &       &   .62 &   .50 \\
+ & okay let's           &   .57 &       &   .44 &   .53 \\
+ & so                   &   .50 &       &   .30 &   .73 \\
+ & answer should        &   .44 &       &   .49 &   .45 \\
+ & alternatively maybe  &  -.32 &       &  -.52 &  -.29 \\
+ & alternatively        &  -.48 &       &  -.53 &  -.24 \\
+ & but                  &  -.34 &       &  -.47 &  -.45 \\
+ & maybe the            &  -.56 &       &  -.42 &  -.30 \\
+\midrule
+\multirow{8}{*}{Qwen3-8B}
+ & okay                 &   .49 &   .72 &   .65 &   .66 \\
+ & answer should        &   .46 &       &   .56 &   .64 \\
+ & okay let's           &   .52 &   .43 &   .55 &   .68 \\
+ & first                &       &   .74 &   .28 &   .54 \\
+ & answer is            &       &  -.57 &  -.35 &  -.70 \\
+ & alternatively        &  -.50 &  -.70 &  -.58 &  -.47 \\
+ & but i'm              &  -.40 &  -.75 &  -.34 &  -.84 \\
+ & but                  &       &  -.67 &  -.50 &  -.58 \\
+\midrule
+\multirow{8}{*}{Qwen3-14B}
+ & okay let's           &   .67 &   .55 &   .51 &   .75 \\
+ & okay                 &   .58 &   .55 &   .59 &   .70 \\
+ & so                   &   .61 &       &   .38 &   .81 \\
+ & answer should        &   .50 &       &   .48 &   .66 \\
+ & might                &  -.10 &       &  -.27 &  -.89 \\
+ & alternatively maybe  &  -.42 &       &  -.53 &  -.39 \\
+ & maybe the            &  -.52 &       &  -.36 &  -.48 \\
+ & alternatively        &  -.55 &       &  -.62 &  -.49 \\
+\midrule
+\multirow{8}{*}{Qwen3-32B}
+ & okay                 &   .62 &   .59 &   .63 &   .79 \\
+ & okay let's           &   .70 &   .48 &   .30 &   .76 \\
+ & so                   &   .65 &       &   .28 &   .70 \\
+ & should be            &   .46 &       &   .55 &   .60 \\
+ & maybe                &  -.52 &       &  -.38 &  -.49 \\
+ & but the              &  -.27 &       &  -.27 &  -.86 \\
+ & but                  &  -.27 &       &  -.55 &  -.82 \\
+ & alternatively        &  -.69 &       &  -.61 &  -.39 \\
+\midrule
+\multirow{8}{*}{OLMo-3-7B}
+ & so                   &   .50 &       &   .25 &   .98 \\
+ & answer should        &   .76 &       &   .40 &   .47 \\
+ & should be            &   .46 &       &   .41 &   .63 \\
+ & okay                 &   .56 &       &   .33 &   .47 \\
+ & the structure        &  -.59 &       &  -.18 &  -.35 \\
+ & perhaps              &  -.69 &       &  -.30 &  -.16 \\
+ & structure            &  -.56 &       &  -.23 &  -.40 \\
+ & alternatively        &  -.49 &       &  -.38 &  -.43 \\
+\midrule
+\multirow{8}{*}{GLM-Z1-9B}
+ & okay                 &   .55 &       &   .38 &   .60 \\
+ & should be            &   .50 &       &   .40 &   .62 \\
+ & so                   &   .72 &       &   .17 &   .58 \\
+ & okay let's           &   .56 &       &   .24 &   .66 \\
+ & maybe the            &  -.68 &       &  -.22 &  -.46 \\
+ & but                  &  -.37 &       &  -.31 &  -.70 \\
+ & alternatively maybe  &  -.72 &       &  -.38 &  -.33 \\
+ & alternatively        &  -.85 &       &  -.41 &  -.43 \\
+\bottomrule
+\end{tabular}
+\caption{Cohen's $d$ of n-grams whose per-trace frequency differs significantly between successful and unsuccessful reasoning traces per model (top 4 per direction shown).}
+\label{tab:effect-size-ngram}
+\end{table}

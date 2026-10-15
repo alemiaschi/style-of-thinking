@@ -1,8 +1,8 @@
 # The Style of Thinking: Linguistic Fingerprints of Reasoning Traces
 
-<!-- TODO: fill in author list, affiliations, venue and links once the paper is published. -->
+<!-- TODO: add affiliations, venue and links once the paper is published. -->
 
-**Authors:** Alessio Miaschi, *TODO* &nbsp;·&nbsp; *TODO: affiliations*
+**Alessio Miaschi, Cristiano Ciaccio, Felice Dell'Orletta, Giulia Venturi**
 
 [**Paper**](TODO) &nbsp;|&nbsp; [**Data**](TODO) &nbsp;|&nbsp; [**Cite**](#citation)
 
@@ -85,31 +85,52 @@ All scripts are run from the repository root and read from `data/`.
 
 | Paper element | Script |
 |---|---|
-| Figure 2 — per-benchmark UD-P and Lex-P distinctiveness profiles | `code/analysis/analysis_model_analysis.py` |
-| §4.1 — distinctiveness vs. accuracy correlation (ρ = −0.575, −0.572) | `code/analysis/analysis_model_analysis.py` |
-| §3.3, Appendix C — two-way ANOVA η² (model × benchmark) | `code/analysis/analysis_model_profile.py` |
+| Per-benchmark UD-P / Lex-P distinctiveness profiles | `analysis_model_analysis.py` |
+| Distinctiveness vs. accuracy correlation | `analysis_model_analysis.py` |
+| Two-way ANOVA η² (model × benchmark) | `analysis_model_profile.py` |
+| Trace-level effect sizes, Profiling-UD | `analysis_tab2_effect_sizes.py` |
+| Trace-level effect sizes, n-grams | `analysis_tab3_ngram_effects.py` |
+| D1 / D10 effect sizes, Profiling-UD | `analysis_tab4_decile_features.py` |
+| D1 / D10 effect sizes, n-grams | `analysis_tab5_ngram_decile.py` |
+| Share of significant features per decile | `analysis_fig3_decile_combined.py` |
+| Share of significant features per model and benchmark | `plot_significance_heatmap.py` |
+| The same for n-grams | `analysis_ngram_significance_heatmap_common.py` |
+| Dot-plot rendering of any effect-size table | `analysis_tab2_dotplot.py` |
 
 ```bash
-python code/analysis/analysis_model_profile.py      # η² variance decomposition
-python code/analysis/analysis_model_analysis.py     # fingerprints + correlations
+python code/analysis/analysis_model_profile.py       # eta^2 variance decomposition
+python code/analysis/analysis_model_analysis.py      # fingerprints + correlations
+python code/analysis/analysis_tab2_effect_sizes.py   # trace-level, Profiling-UD
+python code/analysis/analysis_tab3_ngram_effects.py --min-df-frac 0.05
+python code/analysis/analysis_tab4_decile_features.py --cap 6
+python code/analysis/analysis_tab5_ngram_decile.py
 ```
 
-The remaining scripts in `code/analysis/` cover the successful-vs-unsuccessful analyses of
-§4.2 — trace-level effect sizes (`analysis_00_descriptive.py`, `analysis_01_full_trace.py`),
-n-gram effect sizes (`analysis_ngram_correctness.py`), per-decile significance
-(`analysis_sentence_edge_significance.py`, `analysis_ngram_decile_significance.py`), the
-D1/D10 n-gram table (`analysis_ngram_decile_d1d10_table.py`), and the appendix tables of raw
-feature means (`analysis_megatable_means.py`).
+Every analysis script takes `--models` and `--out`, so the five-model configuration of
+the paper and the extended seven-model one are both reproducible from the same code.
 
-<!-- TODO: map each of the above to its exact paper table/figure number, and add the
-     scripts producing Table 4 (D1/D10 Profiling-UD features), Tables 12-15 and
-     Figures 4-5 (Appendices D and F). -->
+`analysis_tab2_dotplot.py` turns any of the effect-size CSVs into the dot-plot figures:
+
+```bash
+python code/analysis/analysis_tab2_dotplot.py \
+    --csv results/tab4/decile_feature_effects.csv --key feature \
+    --section decile --cap 6 --width 3.01 --gap 0.3 --dot-max 11 --short-models
+```
 
 ### Reproducibility check
 
-The Appendix C η² values were recomputed from the raw profiles: the maximum absolute
-deviation from the values used to order Tables 8–11 is **1.0 × 10⁻¹⁶** across all 124
-features. The §4.1 correlations reproduce exactly (ρ = −0.575 and −0.572, *p* = 0.008).
+Every analysis was validated against the published five-model results before being
+extended to seven models:
+
+| Quantity | Agreement with the paper |
+|---|---|
+| η² variance decomposition (124 features) | max deviation 1.0 × 10⁻¹⁶ |
+| Distinctiveness vs. accuracy correlations | exact (ρ = −0.575, −0.572) |
+| Accuracy per model and benchmark | max deviation 0.05 (rounding) |
+| Trace-level Cohen's *d*, Profiling-UD | 14/14 reference values within 0.01 |
+| Trace-level Cohen's *d*, n-grams | 8/8 reference values within 0.01 |
+| D1 / D10 Cohen's *d* | 13/14 reference values within 0.01 |
+| Share of significant features per model | exact on all 20 cells |
 
 ## Beyond the paper
 
@@ -154,11 +175,11 @@ python code/analysis/analysis_model_analysis.py \
 <!-- TODO: replace with the final reference once the paper is published. -->
 
 ```bibtex
-@inproceedings{miaschi-TODO-style-of-thinking,
-    title     = "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-    author    = "Miaschi, Alessio and TODO",
-    booktitle = "TODO",
-    year      = "TODO"
+@inproceedings{miaschi-etal-TODO-style-of-thinking,
+    title  = "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+    author = "Miaschi, Alessio and Ciaccio, Cristiano and
+              Dell'Orletta, Felice and Venturi, Giulia",
+    year   = "TODO"
 }
 ```
 

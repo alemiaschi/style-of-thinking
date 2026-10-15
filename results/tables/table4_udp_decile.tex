@@ -1,0 +1,108 @@
+\begin{table}[t!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll|rrrr}
+\toprule
+\textbf{Model} & \textbf{Feature} & \textbf{GPQA} & \textbf{MuSR} & \textbf{Strat.QA} & \textbf{BBH} \\
+\midrule
+\multicolumn{6}{c}{\textbf{D1 -- Initial reasoning stage}} \\
+\midrule
+Qwen3-1.7B & \multicolumn{5}{c}{\textit{No feature significant in $\geq$3 benchmarks}} \\
+\midrule
+\multirow{6}{*}{Qwen3-4B}
+ & dep\_discourse       &   .26 &       &   .42 &   .60 \\
+ & dep\_advmod          &  -.30 &       &  -.29 &  -.66 \\
+ & upos\_INTJ           &   .41 &       &   .18 &   .47 \\
+ & upos\_ADV            &  -.32 &       &  -.30 &  -.39 \\
+ & verbs\_mood\_Ind     &   .31 &       &  -.27 &  -.36 \\
+ & dep\_xcomp           &   .37 &       &   .28 &   .23 \\
+\midrule
+\multirow{7}{*}{Qwen3-8B}
+ & verbs\_mood\_Imp     &       &   .58 &   .57 &   .52 \\
+ & subj\_pre            &       &  -.57 &  -.42 &  -.67 \\
+ & dep\_discourse       &       &   .40 &   .40 &   .69 \\
+ & dep\_advmod          &  -.41 &       &  -.37 &  -.55 \\
+ & verbs\_mood\_Ind     &       &  -.57 &  -.25 &  -.47 \\
+ & upos\_INTJ           &   .34 &   .50 &   .15 &   .57 \\
+ & dep\_xcomp           &   .32 &   .67 &   .28 &   .22 \\
+\midrule
+\multirow{7}{*}{Qwen3-14B}
+ & verbs\_mood\_Imp     &       &   .52 &   .48 &   .51 \\
+ & dep\_advmod          &  -.33 &       &  -.33 &  -.84 \\
+ & dep\_discourse       &   .31 &       &   .48 &   .67 \\
+ & dep\_xcomp           &   .41 &   .53 &   .28 &   .39 \\
+ & upos\_INTJ           &   .44 &   .43 &   .20 &   .52 \\
+ & upos\_ADV            &  -.29 &       &  -.31 &  -.55 \\
+ & verbs\_mood\_Ind     &   .24 &       &  -.24 &  -.50 \\
+\midrule
+\multirow{4}{*}{Qwen3-32B}
+ & dep\_discourse       &   .44 &       &   .32 &   .67 \\
+ & upos\_INTJ           &   .45 &   .47 &   .30 &   .58 \\
+ & dep\_advmod          &  -.38 &       &  -.25 &  -.66 \\
+ & upos\_ADV            &  -.42 &       &  -.25 &  -.45 \\
+\midrule
+OLMo-3-7B & \multicolumn{5}{c}{\textit{No feature significant in $\geq$3 benchmarks}} \\
+\midrule
+\multirow{5}{*}{GLM-Z1-9B}
+ & upos\_INTJ           &   .46 &       &   .22 &   .59 \\
+ & dep\_discourse       &   .39 &       &   .23 &   .50 \\
+ & dep\_advmod          &  -.25 &       &  -.18 &  -.63 \\
+ & upos\_ADV            &  -.24 &       &  -.17 &  -.63 \\
+ & subj\_pre            &  -.28 &       &  -.12 &  -.48 \\
+\midrule
+\multicolumn{6}{c}{\textbf{D10 -- Final reasoning stage}} \\
+\midrule
+\multirow{4}{*}{Qwen3-1.7B}
+ & avg\_verb\_edges     &  -.40 &       &  -.12 &  -.42 \\
+ & verbal\_head\_per\_sent &  -.35 &       &  -.17 &  -.42 \\
+ & upos\_PART           &  -.26 &       &  -.19 &  -.47 \\
+ & dep\_mark            &  -.22 &       &  -.19 &  -.50 \\
+\midrule
+\multirow{6}{*}{Qwen3-4B}
+ & upos\_PART           &  -.40 &       &  -.41 &  -.73 \\
+ & dep\_mark            &  -.28 &       &  -.31 &  -.65 \\
+ & upos\_ADV            &   .42 &       &   .24 &   .52 \\
+ & upos\_SCONJ          &  -.24 &       &  -.27 &  -.63 \\
+ & verbal\_head\_per\_sent &  -.36 &       &  -.41 &  -.32 \\
+ & dep\_discourse       &   .46 &       &   .26 &   .30 \\
+\midrule
+\multirow{7}{*}{Qwen3-8B}
+ & aux\_Sing+1          &  -.46 &  -.80 &  -.27 &  -.62 \\
+ & dep\_mark            &  -.44 &       &  -.29 &  -.87 \\
+ & upos\_SCONJ          &  -.40 &       &  -.32 &  -.80 \\
+ & upos\_PART           &  -.30 &       &  -.26 &  -.83 \\
+ & dep\_discourse       &   .43 &       &   .36 &   .42 \\
+ & upos\_ADV            &   .32 &       &   .22 &   .52 \\
+ & upos\_PROPN          &       &   .39 &  -.03 &   .56 \\
+\midrule
+\multirow{5}{*}{Qwen3-14B}
+ & dep\_mark            &  -.39 &       &  -.29 &  -.66 \\
+ & dep\_discourse       &   .52 &       &   .27 &   .49 \\
+ & upos\_ADV            &   .50 &       &   .26 &   .37 \\
+ & dep\_cop             &   .30 &       &   .30 &   .51 \\
+ & upos\_PROPN          &       &   .51 &  -.04 &   .39 \\
+\midrule
+\multirow{5}{*}{Qwen3-32B}
+ & avg\_verb\_edges     &  -.51 &       &  -.22 &  -.50 \\
+ & dep\_mark            &  -.42 &  -.47 &  -.20 &  -.51 \\
+ & upos\_CCONJ          &  -.55 &       &  -.37 &  -.27 \\
+ & dep\_cop             &   .35 &       &   .27 &   .51 \\
+ & upos\_ADV            &   .55 &       &   .16 &   .38 \\
+\midrule
+\multirow{3}{*}{OLMo-3-7B}
+ & dep\_cop             &   .70 &       &   .24 &   .50 \\
+ & upos\_ADV            &   .65 &       &   .11 &   .41 \\
+ & dep\_discourse       &   .40 &       &   .25 &   .46 \\
+\midrule
+\multirow{5}{*}{GLM-Z1-9B}
+ & upos\_PART           &  -.36 &       &  -.27 &  -.68 \\
+ & avg\_verb\_edges     &  -.34 &       &  -.22 &  -.49 \\
+ & upos\_CCONJ          &  -.55 &       &  -.20 &  -.28 \\
+ & aux\_Sing+1          &  -.60 &       &  -.23 &  -.21 \\
+ & dep\_discourse       &   .53 &       &   .19 &   .29 \\
+\bottomrule
+\end{tabular}
+\caption{Linguistic features ranked by absolute Cohen's $d$ in the first (D1) and last (D10) deciles of the reasoning trace, varying significantly between successful and unsuccessful reasoning traces.}
+\label{tab:decili-top20}
+\end{table}
