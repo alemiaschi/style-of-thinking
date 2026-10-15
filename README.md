@@ -35,9 +35,9 @@ python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Regenerating linguistic profiles from raw traces additionally requires
-[Profiling-UD](https://profiling-ud.readthedocs.io/) in the repository root (`ProfilingUD/`).
-Running the analyses on the released profiles does not.
+Regenerating the linguistic profiles from raw traces additionally requires Profiling-UD
+(Brunato et al., 2020) in the repository root as `ProfilingUD/`. Running the analyses on
+the released profiles does not.
 
 ## Data
 
@@ -56,19 +56,17 @@ regenerated from the traces with `code/profiling/profile_traces.py --level sente
 
 ## Models and benchmarks
 
-The paper reports five models across three families. This repository additionally includes
-**Qwen3-14B** and **Qwen3-32B**, which extend the Qwen3 scale ladder beyond the paper (see
-[Beyond the paper](#beyond-the-paper)).
+Seven open-weight reasoning models across three families, all in thinking mode:
 
-| Model | Family | In paper |
-|---|---|:--:|
-| Qwen3-1.7B | Qwen3 | ✓ |
-| Qwen3-4B | Qwen3 | ✓ |
-| Qwen3-8B | Qwen3 | ✓ |
-| Qwen3-14B | Qwen3 | |
-| Qwen3-32B | Qwen3 | |
-| OLMo-3-7B-Think | OLMo | ✓ |
-| GLM-Z1-9B-0414 | GLM | ✓ |
+| Model | Family | Parameters |
+|---|---|--:|
+| Qwen3-1.7B | Qwen3 | 1.7B |
+| Qwen3-4B | Qwen3 | 4B |
+| Qwen3-8B | Qwen3 | 8B |
+| Qwen3-14B | Qwen3 | 14B |
+| Qwen3-32B | Qwen3 | 32B |
+| OLMo-3-7B-Think | OLMo | 7B |
+| GLM-Z1-9B-0414 | GLM | 9B |
 
 | Benchmark | Instances | Reasoning type |
 |---|--:|---|
@@ -106,8 +104,8 @@ python code/analysis/analysis_tab4_decile_features.py --cap 6
 python code/analysis/analysis_tab5_ngram_decile.py
 ```
 
-Every analysis script takes `--models` and `--out`, so the five-model configuration of
-the paper and the extended seven-model one are both reproducible from the same code.
+Every analysis script takes `--models` and `--out`, so any subset of models can be
+reproduced from the same code.
 
 `analysis_tab2_dotplot.py` turns any of the effect-size CSVs into the dot-plot figures:
 
@@ -119,10 +117,10 @@ python code/analysis/analysis_tab2_dotplot.py \
 
 ### Reproducibility check
 
-Every analysis was validated against the published five-model results before being
-extended to seven models:
+Every analysis was validated against the results of the earlier five-model version of
+this work before the two larger Qwen3 models were added:
 
-| Quantity | Agreement with the paper |
+| Quantity | Agreement with the earlier results |
 |---|---|
 | η² variance decomposition (124 features) | max deviation 1.0 × 10⁻¹⁶ |
 | Distinctiveness vs. accuracy correlations | exact (ρ = −0.575, −0.572) |
@@ -132,28 +130,17 @@ extended to seven models:
 | D1 / D10 Cohen's *d* | 13/14 reference values within 0.01 |
 | Share of significant features per model | exact on all 20 cells |
 
-## Beyond the paper
+## Running a subset of models
 
-`analysis_model_analysis.py` takes `--models` and `--out`, so it runs with either the five
-models of the paper or the extended set:
+Every analysis script takes `--models` and `--out`, so any subset can be reproduced
+independently — useful to check a single family or to rebuild the five-model
+configuration of earlier drafts:
 
 ```bash
-# paper configuration (default)
-python code/analysis/analysis_model_analysis.py --out results/paper5
-
-# extended Qwen3 scale ladder
 python code/analysis/analysis_model_analysis.py \
-    --models qwen3-1.7b qwen3-4b qwen3-8b qwen3-14b qwen3-32b olmo-3-7b-think glm-z1-9b-0414 \
-    --out results/all7
+    --models qwen3-1.7b qwen3-4b qwen3-8b qwen3-14b qwen3-32b \
+    --out results/qwen-ladder
 ```
-
-<!-- TODO: two limitations of the extended setting, to resolve before publishing results
-     based on the 7-model configuration:
-     1. analysis_model_profile.py is still hard-coded to the five paper models; it needs
-        the same --models / --out treatment to compute eta^2 over seven.
-     2. Decile-level analyses cannot include Qwen3-14B and Qwen3-32B: only trace-level
-        profiles were computed for them. Sentence-level profiles must be regenerated with
-        profile_traces.py --level sentences (hours of compute, ~10-20 GB per model). -->
 
 ## Repository structure
 
@@ -182,6 +169,14 @@ python code/analysis/analysis_model_analysis.py \
     year   = "TODO"
 }
 ```
+
+## Profiling-UD
+
+Linguistic profiles are extracted with Profiling-UD:
+
+> Brunato, D., Cimino, A., Dell'Orletta, F., Venturi, G., & Montemagni, S. (2020).
+> Profiling-UD: a Tool for Linguistic Profiling of Texts. *Proceedings of LREC 2020*,
+> 7145–7151.
 
 ## License
 

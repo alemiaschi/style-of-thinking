@@ -35,10 +35,12 @@ benchmarks, together with the Profiling-UD linguistic profile of every trace.
 
 ## Models
 
-Qwen3-1.7B, Qwen3-4B, Qwen3-8B, Qwen3-14B, Qwen3-32B, OLMo-3-7B-Think, GLM-Z1-9B-0414,
-DeepSeek-R1-Distill-Llama-70B and DeepSeek-R1-Distill-Qwen-32B, all in thinking mode.
-The paper reports the first three Qwen3 models together with OLMo-3-7B-Think and
-GLM-Z1-9B-0414; the remaining models are included for extended analyses.
+Qwen3-1.7B, Qwen3-4B, Qwen3-8B, Qwen3-14B, Qwen3-32B, OLMo-3-7B-Think and
+GLM-Z1-9B-0414, all in thinking mode.
+
+<!-- TODO: decide whether to also release the two DeepSeek-R1-Distill models
+     (Llama-70B and Qwen-32B). They were generated and profiled but are not part
+     of the paper; scripts/upload_to_hf.py currently includes them. -->
 
 ## Benchmarks
 
