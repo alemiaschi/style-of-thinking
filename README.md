@@ -25,7 +25,7 @@ To appear in **Findings of the Association for Computational Linguistics: EACL 2
 > final answer are particularly informative about reasoning success.
 
 <p align="center">
-  <img src="assets/graphical_abstract.png" width="820" alt="Overview of the framework: trace generation, linguistic fingerprint extraction, and analysis">
+  <img src="assets/graphical_abstract.png" width="640" alt="Overview of the framework: trace generation, linguistic fingerprint extraction, and analysis">
 </p>
 
 This repository contains the code, data pointers, and results needed to reproduce the
