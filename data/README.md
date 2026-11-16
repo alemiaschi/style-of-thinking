@@ -1,7 +1,7 @@
 # Data
 
 Reasoning traces and linguistic profiles are distributed on HuggingFace Datasets:
-**[TODO: dataset link]**
+**[alemiaschi/style-of-thinking](https://huggingface.co/datasets/alemiaschi/style-of-thinking)**
 
 They are not versioned in this repository because of their size.
 
@@ -14,7 +14,7 @@ They are not versioned in this repository because of their size.
 ## Download
 
 ```bash
-huggingface-cli download TODO --repo-type dataset --local-dir data
+huggingface-cli download alemiaschi/style-of-thinking --repo-type dataset --local-dir data
 ```
 
 ## Expected layout
@@ -54,3 +54,14 @@ analyses of §4.2.2. They total 58.8 GB and are not distributed. Regenerate them
 python code/profiling/profile_traces.py --level sentences \
     --inputs data/traces/{model}/*.jsonl
 ```
+
+The dataset is **gated with automatic approval**: you accept the terms once,
+with a click, and the files are yours. The gate is there because the GPQA
+traces restate the questions they reason about, and the GPQA authors ask that
+those not be posted online in plain text, to keep the benchmark out of
+training corpora. Gating is a repository-level setting on the Hub, so it
+covers the other three benchmarks too, although their own licences (MIT) would
+not require it.
+
+Until the proceedings are published the dataset is private, and the link above
+will return a 404 for anyone else.

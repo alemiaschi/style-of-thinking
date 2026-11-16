@@ -9,7 +9,7 @@
 
 To appear in **Findings of the Association for Computational Linguistics: EACL 2027**.
 
-[**Paper**](TODO) &nbsp;|&nbsp; [**Data**](TODO) &nbsp;|&nbsp; [**Cite**](#citation)
+[**Paper**](TODO) &nbsp;|&nbsp; [**Data**](https://huggingface.co/datasets/alemiaschi/style-of-thinking) &nbsp;|&nbsp; [**Cite**](#citation)
 
 > **Abstract.** Reasoning models generate extended chains of thought before producing a
 > final answer, yet little is known about how linguistic characteristics model the style of

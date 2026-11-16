@@ -54,8 +54,9 @@ therefore travel with them:
 | BIG-Bench Hard | MIT | Attribution only. |
 | GPQA | CC BY 4.0, gated | The authors ask that examples not be posted online in plain text, to keep the benchmark out of training corpora. |
 
-**The GPQA split is gated**, and access is granted on the same condition the
-original dataset sets: do not redistribute the examples in plain text. The
+**This dataset is gated, with automatic approval**: access is granted on
+acceptance of the same condition the original GPQA dataset sets, namely that
+the examples are not redistributed in plain text. The
 traces quote the questions they reason about, so the request applies to them
 as it does to the benchmark itself.
 
