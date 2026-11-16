@@ -1,8 +1,13 @@
 # The Style of Thinking: Linguistic Fingerprints of Reasoning Traces
 
-<!-- TODO: affiliations, venue and paper link. -->
+<!-- TODO: paper link, once the proceedings are online. -->
 
-**Alessio Miaschi, Cristiano Ciaccio, Felice Dell'Orletta, Giulia Venturi**
+**Alessio Miaschi**¹, **Cristiano Ciaccio**¹ ², **Felice Dell'Orletta**¹, **Giulia Venturi**¹
+
+¹ Istituto di Linguistica Computazionale "Antonio Zampolli" (CNR-ILC), ItaliaNLP Lab, Pisa
+² Department of Computer Science, University of Pisa, Pisa
+
+To appear in **Findings of the Association for Computational Linguistics: EACL 2027**.
 
 [**Paper**](TODO) &nbsp;|&nbsp; [**Data**](TODO) &nbsp;|&nbsp; [**Cite**](#citation)
 
