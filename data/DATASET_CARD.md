@@ -33,7 +33,7 @@ extra_gated_fields:
 
 # The Style of Thinking: Reasoning Traces and Linguistic Profiles
 
-![Overview of the framework](https://raw.githubusercontent.com/alemiaschi/style-of-thinking/main/assets/graphical_abstract.png)
+![Overview of the framework](https://huggingface.co/datasets/alemiaschi/style-of-thinking/resolve/main/assets/graphical_abstract.png)
 
 Supporting data for **The Style of Thinking: Linguistic Fingerprints of
 Reasoning Traces**, to appear in *Findings of the Association for
