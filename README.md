@@ -177,6 +177,9 @@ Linguistic profiles are extracted with Profiling-UD:
 
 ## License
 
-<!-- TODO: confirm the license for code and data. -->
+Code is released under the [MIT licence](LICENSE); the data under
+[CC BY 4.0](data/DATASET_CARD.md), which also records the terms of the four
+source benchmarks. The GPQA split is gated, following the access conditions of
+the original benchmark.
 
 Released under the MIT License. See [`LICENSE`](LICENSE).

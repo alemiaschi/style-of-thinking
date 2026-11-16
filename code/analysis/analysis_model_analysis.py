@@ -21,7 +21,7 @@ Usage
 
   # any model subset / order (columns of every fingerprint), own output dir:
   ... notebooks/analysis_model_analysis.py --models qwen3-1.7b qwen3-4b qwen3-8b \\
-        olmo-3-7b-think glm-z1-9b-0414 deepseek-r1-distill-llama-70b qwen3-32b \\
+        olmo-3-7b-think glm-z1-9b-0414 qwen3-32b \\
         --out results/model_analysis_7models
 """
 import argparse
@@ -45,9 +45,7 @@ warnings.filterwarnings('ignore')
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 LABELS = {'qwen3-1.7b': 'Qwen3-1.7B', 'qwen3-4b': 'Qwen3-4B', 'qwen3-8b': 'Qwen3-8B',
           'qwen3-14b': 'Qwen3-14B', 'qwen3-32b': 'Qwen3-32B',
-          'olmo-3-7b-think': 'OLMo-3-7B', 'glm-z1-9b-0414': 'GLM-Z1-9B',
-          'deepseek-r1-distill-llama-70b': 'DS-R1-70B',
-          'deepseek-r1-distill-qwen-32b': 'DS-R1-Q32B'}
+          'olmo-3-7b-think': 'OLMo-3-7B', 'glm-z1-9b-0414': 'GLM-Z1-9B'}
 DEFAULT_MODELS = ['qwen3-1.7b', 'qwen3-4b', 'qwen3-8b', 'olmo-3-7b-think', 'glm-z1-9b-0414']
 _ap = argparse.ArgumentParser(description='Model-profile analysis (fingerprints + distinctiveness).')
 _ap.add_argument('--models', nargs='+', default=DEFAULT_MODELS,

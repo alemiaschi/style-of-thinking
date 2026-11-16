@@ -13,9 +13,9 @@ Authenticate first with:  huggingface-cli login
 import argparse, os, sys
 
 SRC = os.environ.get('STYLE_OF_THINKING_DATA', 'data')
+# The seven models of the paper.
 MODELS = ['qwen3-1.7b', 'qwen3-4b', 'qwen3-8b', 'qwen3-14b', 'qwen3-32b',
-          'olmo-3-7b-think', 'glm-z1-9b-0414',
-          'deepseek-r1-distill-llama-70b', 'deepseek-r1-distill-qwen-32b']
+          'olmo-3-7b-think', 'glm-z1-9b-0414']
 DATASETS = ['gpqa_main', 'musr_murder_mysteries', 'strategyqa_train', 'bbh_selected']
 
 def plan():
