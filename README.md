@@ -1,6 +1,6 @@
 # The Style of Thinking: Linguistic Fingerprints of Reasoning Traces
 
-<!-- TODO: add affiliations, venue and links once the paper is published. -->
+<!-- TODO: affiliations, venue and paper link. -->
 
 **Alessio Miaschi, Cristiano Ciaccio, Felice Dell'Orletta, Giulia Venturi**
 
@@ -159,16 +159,8 @@ python code/analysis/analysis_model_analysis.py \
 
 ## Citation
 
-<!-- TODO: replace with the final reference once the paper is published. -->
-
-```bibtex
-@inproceedings{miaschi-etal-TODO-style-of-thinking,
-    title  = "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-    author = "Miaschi, Alessio and Ciaccio, Cristiano and
-              Dell'Orletta, Felice and Venturi, Giulia",
-    year   = "TODO"
-}
-```
+The BibTeX entry will be added here once the proceedings are published; see
+[`CITATION.bib`](CITATION.bib).
 
 ## Profiling-UD
 

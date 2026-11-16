@@ -1,0 +1,110 @@
+\begin{table}[t!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll|rrrr}
+\toprule
+\textbf{Model} & \textbf{N-gram} & \textbf{GPQA} & \textbf{MuSR} & \textbf{Strat.QA} & \textbf{BBH} \\
+\midrule
+\multicolumn{6}{c}{\textbf{D1 -- Initial reasoning stage}} \\
+\midrule
+Qwen3-1.7B & \multicolumn{5}{c}{\textit{No n-gram significant in $\geq$3 benchmarks}} \\
+\midrule
+\multirow{6}{*}{Qwen3-4B}
+ & okay                 &   .42 &       &   .46 &   .31 \\
+ & okay let's           &   .41 &       &   .36 &   .31 \\
+ & let's                &   .34 &       &   .36 &   .33 \\
+ & the question         &   .43 &       &   .25 &  -.22 \\
+ & at the               &  -.23 &       &  -.13 &  -.52 \\
+ & but                  &  -.34 &       &  -.22 &  -.14 \\
+\midrule
+\multirow{6}{*}{Qwen3-8B}
+ & okay                 &   .43 &   .57 &   .53 &   .41 \\
+ & okay let's           &   .44 &       &   .48 &   .41 \\
+ & let's                &   .43 &       &   .48 &   .41 \\
+ & but                  &       &  -.71 &  -.24 &  -.17 \\
+ & wait                 &  -.47 &  -.40 &  -.21 &       \\
+ & this                 &   .36 &       &   .37 &  -.10 \\
+\midrule
+\multirow{3}{*}{Qwen3-14B}
+ & okay                 &   .56 &       &   .35 &   .40 \\
+ & okay let's           &   .56 &       &   .33 &   .40 \\
+ & let's                &   .39 &       &   .33 &   .38 \\
+\midrule
+\multirow{6}{*}{Qwen3-32B}
+ & okay                 &   .56 &       &   .38 &   .49 \\
+ & okay let's           &   .57 &       &   .23 &   .46 \\
+ & let's                &   .47 &       &   .24 &   .45 \\
+ & to                   &   .32 &       &  -.30 &  -.40 \\
+ & but                  &  -.45 &       &  -.25 &  -.29 \\
+ & other                &  -.10 &       &  -.13 &  -.23 \\
+\midrule
+\multirow{5}{*}{OLMo-3-7B}
+ & question             &   .44 &       &   .19 &  -.43 \\
+ & okay                 &   .47 &       &   .29 &   .18 \\
+ & but                  &  -.38 &       &  -.19 &  -.28 \\
+ & to a                 &  -.23 &       &  -.16 &  -.11 \\
+ & not                  &  -.12 &       &  -.10 &  -.20 \\
+\midrule
+\multirow{6}{*}{GLM-Z1-9B}
+ & okay                 &   .46 &       &   .17 &   .25 \\
+ & but                  &  -.35 &       &  -.17 &  -.33 \\
+ & okay let's           &   .43 &       &   .12 &   .25 \\
+ & let's                &   .28 &       &   .13 &   .23 \\
+ & figure               &   .01 &       &  -.16 &  -.42 \\
+ & but the              &  -.25 &       &  -.19 &  -.08 \\
+\midrule
+\multicolumn{6}{c}{\textbf{D10 -- Final reasoning stage}} \\
+\midrule
+Qwen3-1.7B & \multicolumn{5}{c}{\textit{No n-gram significant in $\geq$3 benchmarks}} \\
+\midrule
+\multirow{6}{*}{Qwen3-4B}
+ & so                   &   .52 &       &   .32 &   .54 \\
+ & not                  &  -.36 &       &  -.24 &  -.41 \\
+ & alternatively        &  -.40 &       &  -.18 &  -.40 \\
+ & but                  &  -.41 &       &  -.33 &  -.21 \\
+ & maybe the            &  -.40 &       &  -.16 &  -.21 \\
+ & maybe                &  -.31 &       &  -.20 &  -.24 \\
+\midrule
+\multirow{6}{*}{Qwen3-8B}
+ & i'm                  &  -.44 &  -.82 &  -.26 &  -.56 \\
+ & but i'm              &  -.33 &  -.76 &  -.20 &  -.71 \\
+ & i'm not              &  -.39 &  -.76 &  -.20 &  -.63 \\
+ & not sure             &  -.38 &  -.70 &  -.10 &  -.56 \\
+ & sure                 &  -.40 &  -.73 &  -.11 &  -.43 \\
+ & because              &       &  -.47 &  -.19 &  -.57 \\
+\midrule
+\multirow{6}{*}{Qwen3-14B}
+ & answer               &   .42 &       &   .38 &   .37 \\
+ & answer should        &   .36 &       &   .39 &   .38 \\
+ & should be            &   .35 &       &   .39 &   .38 \\
+ & to                   &  -.20 &       &  -.15 &  -.66 \\
+ & if                   &  -.26 &       &  -.20 &  -.44 \\
+ & might                &  -.04 &       &  -.36 &  -.49 \\
+\midrule
+\multirow{6}{*}{Qwen3-32B}
+ & if                   &  -.56 &  -.59 &  -.19 &  -.49 \\
+ & but                  &  -.40 &       &  -.37 &  -.25 \\
+ & maybe the            &  -.35 &       &  -.19 &  -.48 \\
+ & might                &  -.16 &       &  -.23 &  -.58 \\
+ & is                   &   .38 &       &  -.04 &   .51 \\
+ & maybe                &  -.34 &       &  -.29 &  -.31 \\
+\midrule
+\multirow{4}{*}{OLMo-3-7B}
+ & so                   &   .75 &       &   .20 &   .66 \\
+ & alternatively        &  -.34 &       &  -.18 &  -.19 \\
+ & on                   &  -.27 &       &  -.13 &  -.09 \\
+ & maybe the            &  -.21 &       &  -.12 &  -.10 \\
+\midrule
+\multirow{6}{*}{GLM-Z1-9B}
+ & should               &   .38 &       &   .28 &   .41 \\
+ & should be            &   .36 &       &   .28 &   .41 \\
+ & answer should        &   .33 &       &   .28 &   .40 \\
+ & alternatively        &  -.60 &       &  -.19 &  -.14 \\
+ & not                  &  -.34 &       &  -.14 &  -.40 \\
+ & answer               &   .29 &       &   .28 &   .29 \\
+\bottomrule
+\end{tabular}
+\caption{Cohen's $d$ of n-grams separating successful from unsuccessful traces at the first (D1) and last (D10) decile. Per model and decile, the six n-grams with largest mean $|d|$ among those significant in $\geq$3 benchmarks.}
+\label{tab:ngram-decili}
+\end{table}

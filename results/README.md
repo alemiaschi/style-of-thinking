@@ -12,6 +12,8 @@ once the data has been downloaded (see [`data/README.md`](../data/README.md)).
 | `fig_udp_trace`, `fig_lexp_trace` | trace-level effect sizes, successful vs unsuccessful |
 | `fig_udp_decile`, `fig_lexp_decile` | the same at the first (D1) and last (D10) decile |
 | `significance_heatmap`, `ngram_significance_heatmap_common10` | share of significant features / n-grams per model and benchmark |
+| `fig_direction_decile` | the same share split by direction: how much of the signal points to successful and how much to unsuccessful reasoning |
+| `fig_direction_by_benchmark`, `fig_direction_by_model` | the direction split, one panel per benchmark / per model |
 
 The four `fig_*` dot plots encode the magnitude of Cohen's *d* as dot area and its
 sign as colour; empty cells are not significant in that benchmark. They are sized to
@@ -19,7 +21,8 @@ a single column (3.07 in) and need no rescaling in LaTeX.
 
 ## `tables/`
 
-LaTeX source for the effect-size tables, as an alternative to the dot plots above.
+LaTeX source for the effect-size tables, as an alternative to the dot plots above,
+plus `table7_decile_means.tex` with the mean share of significant features per decile.
 
 ## `appendix/`
 
