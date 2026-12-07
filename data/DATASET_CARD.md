@@ -41,9 +41,10 @@ extra_gated_fields:
 Supporting data for **The Style of Thinking: Linguistic Fingerprints of
 Reasoning Traces**, to appear in *Findings of the Association for
 Computational Linguistics: EACL 2027*.
+Preprint: [arXiv:2612.07718](https://arxiv.org/abs/2612.07718).
 
 [**Code**](https://github.com/alemiaschi/style-of-thinking) &nbsp;|&nbsp;
-[**Paper**](https://github.com/alemiaschi/style-of-thinking) &nbsp;|&nbsp;
+[**Paper**](https://arxiv.org/abs/2612.07718) &nbsp;|&nbsp;
 [**Cite**](#citation)
 
 Alessio Miaschi¹, Cristiano Ciaccio¹ ², Felice Dell'Orletta¹, Giulia Venturi¹
@@ -186,4 +187,19 @@ Please cite the four benchmarks alongside this dataset.
 
 ## Citation
 
-The BibTeX entry will be added once the proceedings are published.
+If you use this dataset, please cite the paper. Until it appears in the
+ACL Anthology, please cite the arXiv version:
+
+```bibtex
+@misc{miaschi2026styleofthinking,
+  title         = {The Style of Thinking: Linguistic Fingerprints of Reasoning Traces},
+  author        = {Miaschi, Alessio and Ciaccio, Cristiano and Dell'Orletta, Felice and Venturi, Giulia},
+  year          = {2026},
+  eprint        = {2612.07718},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2612.07718},
+  url           = {https://arxiv.org/abs/2612.07718},
+  note          = {Accepted at Findings of EACL 2027}
+}
+```

@@ -4,3 +4,7 @@ data/profiled/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# local only, never published
+web/
+PROJECT_NOTES.md

@@ -1,20 +1,19 @@
 # The Style of Thinking: Linguistic Fingerprints of Reasoning Traces
 
-<!-- TODO: paper link, once the proceedings are online. -->
-
 **Alessio Miaschi**¹, **Cristiano Ciaccio**¹ ², **Felice Dell'Orletta**¹, **Giulia Venturi**¹
 
 ¹ Istituto di Linguistica Computazionale "Antonio Zampolli" (CNR-ILC), ItaliaNLP Lab, Pisa
 ² Department of Computer Science, University of Pisa, Pisa
 
 To appear in **Findings of the Association for Computational Linguistics: EACL 2027**.
+Preprint: [arXiv:2612.07718](https://arxiv.org/abs/2612.07718).
 
-[**Paper**](TODO) &nbsp;|&nbsp; [**Data**](https://huggingface.co/datasets/alemiaschi/style-of-thinking) &nbsp;|&nbsp; [**Cite**](#citation)
+[**Paper**](https://arxiv.org/abs/2612.07718) &nbsp;|&nbsp; [**Data**](https://huggingface.co/datasets/alemiaschi/style-of-thinking) &nbsp;|&nbsp; [**Cite**](#citation)
 
 > **Abstract.** Reasoning models generate extended chains of thought before producing a
 > final answer, yet little is known about how linguistic characteristics model the style of
 > thinking. We introduce a framework to extract the linguistic fingerprints of reasoning
-> traces produced by five thinking LLMs across three model families and four reasoning
+> traces produced by seven thinking LLMs across three model families and four reasoning
 > benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models
 > exhibit distinct linguistic styles, whose distinctiveness decreases with model scale and
 > is negatively associated with model accuracy. Comparing successful and unsuccessful
@@ -164,8 +163,24 @@ python code/analysis/analysis_model_analysis.py \
 
 ## Citation
 
-The BibTeX entry will be added here once the proceedings are published; see
-[`CITATION.bib`](CITATION.bib).
+If you use this code or data, please cite the paper. Until it appears in the
+ACL Anthology, please cite the arXiv version:
+
+```bibtex
+@misc{miaschi2026styleofthinking,
+  title         = {The Style of Thinking: Linguistic Fingerprints of Reasoning Traces},
+  author        = {Miaschi, Alessio and Ciaccio, Cristiano and Dell'Orletta, Felice and Venturi, Giulia},
+  year          = {2026},
+  eprint        = {2612.07718},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2612.07718},
+  url           = {https://arxiv.org/abs/2612.07718},
+  note          = {Accepted at Findings of EACL 2027}
+}
+```
+
+The same entry is in [`CITATION.bib`](CITATION.bib).
 
 ## Profiling-UD
 
